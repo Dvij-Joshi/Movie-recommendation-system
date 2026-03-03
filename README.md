@@ -50,6 +50,5 @@ To run the application locally, you must serve the files via a local web server 
 **Dashboard View & Search**
 ![Dashboard View](.system_generated/click_feedback_1772553198420.png)
 
-## License
 
-This project is licensed under the MIT License.
+
