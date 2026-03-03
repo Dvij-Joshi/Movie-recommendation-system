@@ -45,8 +45,6 @@ To run the application locally, you must serve the files via a local web server 
 
 ## Screenshots
 
-*(The UI employs a rigid, high-contrast, flat design aesthetic)*
-
 **Dashboard View & Search**
 ![Dashboard View](.system_generated/click_feedback_1772553198420.png)
 
