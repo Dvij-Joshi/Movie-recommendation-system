@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineMatch | Premium Movie Recommendations</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Use basic SVG icons to emulate a clean professional tool -->
+</head>
+
+<body>
+
+  <div class="app-layout">
+
+    <!-- Sidebar / Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="logo">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="2.18" ry="2.18"></rect>
+            <line x1="7" y1="2" x2="7" y2="22"></line>
+            <line x1="17" y1="2" x2="17" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <line x1="2" y1="7" x2="7" y2="7"></line>
+            <line x1="2" y1="17" x2="7" y2="17"></line>
+            <line x1="17" y1="17" x2="22" y2="17"></line>
+            <line x1="17" y1="7" x2="22" y2="7"></line>
+          </svg>
+          <h1>CineMatch</h1>
+        </div>
+      </div>
+
+      <div class="sidebar-content">
+        <div class="search-section">
+          <div class="search-input-wrapper">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="searchInput" type="text" placeholder="Search movies..." autocomplete="off">
+          </div>
+        </div>
+
+        <div class="list-section">
+          <div class="list-header">All Movies</div>
+          <ul id="movieList" class="movie-list">
+            <li class="loading-state">Loading movies...</li>
+          </ul>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <main class="workspace">
+
+      <!-- Topbar Header -->
+      <header class="topbar">
+        <div class="breadcrumb">
+          Library / <span class="current-page">Recommendations</span>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-secondary">Share</button>
+          <div class="avatar">U</div>
+        </div>
+      </header>
+
+      <!-- Content Area -->
+      <div class="content-scroll">
+        <div class="content-inner">
+
+          <!-- Selected Movie Overview -->
+          <div id="selectedMovie" class="overview-panel empty-state">
+            <div class="empty-content">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#B3B3B3" stroke-width="1.5">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="17 8 12 3 7 8"></polyline>
+                <line x1="12" y1="3" x2="12" y2="15"></line>
+              </svg>
+              <h2>Select a movie to begin</h2>
+              <p>Choose a movie from the sidebar to view detailed recommendations.</p>
+            </div>
+          </div>
+
+          <!-- Recommendations Grid -->
+          <div class="recommendations-container">
+            <div class="section-header">
+              <h3>Top Recommendations</h3>
+              <div class="header-tools">
+                <span class="view-toggle active"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                  </svg></span>
+                <span class="view-toggle"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                  </svg></span>
+              </div>
+            </div>
+
+            <div id="recommendations" class="grid-layout">
+              <!-- Grid Items Populated via JS -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </main>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
